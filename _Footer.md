@@ -1,0 +1,1 @@
+Spec ฉบับจริงอยู่ที่ [`docs/`](https://github.com/Surabodee-Phasuk/Stock-Sentiment-Pipeline/blob/main/docs/README.md)
