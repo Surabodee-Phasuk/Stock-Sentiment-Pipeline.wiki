@@ -1,5 +1,4 @@
 **Stock News Sentiment**
-
 - [[Home]]
 - [[Project Overview]]
 - [[Architecture]]
